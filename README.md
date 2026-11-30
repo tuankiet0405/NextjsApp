@@ -8,10 +8,7 @@ Guests browse cabins, check availability, book stays, manage their reservations,
 
 > Started from Jonas Schmedtmann's Next.js course project, then extended with the features, security hardening, TypeScript and tests listed under [What I built on top of the course](#what-i-built-on-top-of-the-course).
 
-<!-- TODO: add after deploying -->
-**Live demo:** _coming soon_ · **Demo account:** `demo@wildoasis.dev` / `Demo@1234`
-
-<!-- TODO: screenshots in docs/screenshots/ -->
+**Live demo:** [nextjs-app-xi-one.vercel.app](https://nextjs-app-xi-one.vercel.app) · **Demo account:** `demo@wildoasis.dev` / `Demo@1234`
 
 ## Features
 
@@ -61,6 +58,15 @@ cp .env.example .env.local   # then fill in the values
 3. Copy **Project URL** and the **service_role** key (Project Settings → API) into `.env.local`.
 4. Generate `AUTH_SECRET` with `npx auth secret`.
 5. `npm run dev` and open http://localhost:3000
+
+### Run with Docker
+
+```bash
+cp .env.example .env.local   # fill in Supabase + AUTH_SECRET
+docker compose up --build
+```
+
+The app runs on http://localhost:3000.
 
 Seeded accounts (password `Demo@1234`): `demo@wildoasis.dev` (guest) and `admin@wildoasis.dev` (admin — local only).
 
